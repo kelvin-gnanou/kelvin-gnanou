@@ -1,82 +1,82 @@
 <p align="center">
-  <img src="assets/a.png" width="100%" alt="kelvin.gnanou.dev@gmail.com">
+  <img src="assets/a.png" width="100%" alt="Gnanou Kelvin — Computer Engineering, AI & Data Science">
 </p>
 
 # GNANOU KELVIN
 
-**Computer Engineering Student**
+**Computer Engineering Student | AI & Data Science**
 
 ---
 
 ## Professional Profile
 
-Computer Engineering student 
-interested in understanding complex systems and developing efficient computational solutions, 
-with a focus on Artificial Intelligence and Data Science.
+Computer Engineering student at the Mohammadia School of Engineers (EMI), interested in the intersection of mathematics, algorithms, and intelligent systems.
 
 ---
 
 ## Technical Skills
 
-### Programming Languages
+### Programming & Query Languages
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat\&logo=python\&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat\&logo=cplusplus\&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat\&logo=c\&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat\&logo=postgresql\&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat\&logo=openjdk\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat\&logo=javascript\&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
 
-### Web Development
+### Web Technologies
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat\&logo=html5\&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat\&logo=css3\&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 
 ### Databases
 
-![MySQL](https://img.shields.io/badge/MySQL-4169E1?style=flat\&logo=mysql\&logoColor=white)
+![Oracle SQL](https://img.shields.io/badge/Oracle_SQL-F80000?style=flat&logo=oracle&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
 
 ### Development Tools & Environment
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat\&logo=linux\&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat\&logo=git\&logoColor=white)
-![Clang](https://img.shields.io/badge/Clang-262D3A?style=flat\&logo=llvm\&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![Clang](https://img.shields.io/badge/Clang-262D3A?style=flat&logo=llvm&logoColor=white)
+![GCC](https://img.shields.io/badge/GCC-555555?style=flat&logo=gnu&logoColor=white)
+![GNU Make](https://img.shields.io/badge/GNU_Make-A42E2B?style=flat&logo=gnu&logoColor=white)
 
-### Computer Science Fundamentals
-
-Data Structures · Algorithms · Complexity Analysis · Object-Oriented Programming · Memory Management
 
 ---
 
 ## Education
 
-**Mohammadia School of Engineers (EMI)**
+**Mohammadia School of Engineers (EMI)**  
 Computer Engineering | 2026 – Present
 
-**Faculty of Sciences and Technology of Fez (FST)**
+**Faculty of Sciences and Technology of Fez (FST)**  
 DEUST – Mathematics and Computer Science | 2024 – 2026
 
 ---
 
 ## Featured Projects
 
-### [Portfolio](https://kelvin-gnanou.github.io)
-
-Personal portfolio showcasing projects, technical skills, and professional work.
-
-**Technologies:** HTML5 · CSS3 · JavaScript
-
 ### [libds](https://github.com/kelvin-gnanou/libds)
 
-A modular C11 library of fundamental data structures, built with a focus on clear APIs and reliable memory management.
+A modular C11 library implementing fundamental data structures, with an emphasis on clear interfaces, algorithmic principles, and disciplined memory management.
 
 **Technologies:** C11 · GNU Make · Clang · GCC
+
+### [Personal Portfolio](https://kelvin-gnanou.github.io/)
+
+A personal website showcasing my background, technical skills, projects, and professional interests.
+
+**Technologies:** HTML5 · CSS3 · JavaScript
 
 ---
 
 ## Areas of Interest
 
-Artificial Intelligence · Machine Learning · Data Science · Algorithms · Optimization · Computational Methods
+Artificial Intelligence · Machine Learning · Data Science · Algorithms
 
 ---
 
